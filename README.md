@@ -225,6 +225,11 @@ $Shortcut.Save()
 
 ## Release Notes
 
+### What's New in v1.0.1
+
+- **Code signing:** Now signed with Microsoft Azure Artifact Signing (Authenticode).
+- **No functional changes:** Same code and behavior as the previous version—this patch bump is strictly to ship the signed release.
+
 ### v1.0.0 - Initial Release
 
 Initial release of `Convert-ImageToIco.ps1`, a single-file PowerShell script that turns PNG, JPG, JPEG, BMP, GIF, and TIFF images into transparent, multi-size Windows `.ico` files (16, 24, 32, 48, 64, 128, and 256 px) with no external dependencies.
